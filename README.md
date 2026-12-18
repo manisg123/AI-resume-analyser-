@@ -262,8 +262,8 @@ footer{text-align:center;padding:25px;color:#94a3b8}
   <div class="field"><label>Gemini API Key</label><input type="password" id="apiKey" placeholder="Paste your Gemini API key"></div>
   <div class="field"><label>Gemini Model</label>
    <select id="modelName">
+    <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash-lite</option>
     <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
-    <option value="gemini-2.0-flash">Gemini 2.0 Flash</option>
    </select>
   </div>
   <button class="primary" onclick="saveSettings()">Save AI Settings</button>
